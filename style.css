@@ -98,5 +98,6 @@ h2 {
 .gallery > div {
     flex: 0 0 125px;
     height: 78px;
-    background: url("trend.png") center no-repeat;
+    border: 1px solid black;
+    background: #fcc635 url("pikachu.webp") center / contain no-repeat;
 }
